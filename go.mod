@@ -1,6 +1,6 @@
 module github.com/xeptore/unqr
 
-go 1.26.4
+go 1.26.6
 
 require github.com/makiuchi-d/gozxing v0.1.1
 
